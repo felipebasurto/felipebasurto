@@ -14,10 +14,10 @@ ai guy. I build agents, LLM systems, and useful developer tools. Portfolio → *
 
 ## Community
 
-I run [**SpaceXAI**](https://x.ai/) events across Europe — meetups, hackathons, workshops.
+Part of the [**SpaceXSI Community**](https://x.ai/). Meetups, hackathons and workshops across Europe.
 
 ---
 
-[`site`](https://felipebasurto.com) · [`@fildotai`](https://x.com/fildotai) · [`linkedin`](https://www.linkedin.com/in/felipe-basurto-barrio/) · [`email`](mailto:felipeasurtobarrio@gmail.com)
+[`site`](https://felipebasurto.com) · [`@fildotai`](https://x.com/fildotai) · [`linkedin`](https://www.linkedin.com/in/felipe-basurto-barrio/) · [`email`](mailto:hello@felipebasurto.com)
 
 `EOF`
